@@ -1,1 +1,83 @@
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" />
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="24dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_name"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#172F54" />
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="32dp"
+                android:contentDescription="@string/avatar"
+                android:src="@drawable/avatar" />
+
+            <TextView style="@style/Label" android:layout_marginTop="0dp"
+                android:text="@string/full_name" />
+            <TextView style="@style/Value" android:text="@string/student" />
+
+            <TextView style="@style/Label" android:layout_marginTop="16dp"
+                android:text="@string/group_label" />
+            <TextView style="@style/Value" android:text="@string/group" />
+
+            <TextView style="@style/Label" android:layout_marginTop="16dp"
+                android:text="@string/specialty_label" />
+            <TextView style="@style/Value" android:text="@string/specialty" />
+
+            <Button
+                android:id="@+id/showContacts"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="32dp"
+                android:background="@drawable/action"
+                android:text="@string/contacts"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp"
+        android:background="#242156B5" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:orientation="horizontal">
+        <ImageButton
+            android:id="@+id/profile"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="match_parent"
+            android:background="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/profile"
+            android:src="@drawable/profile" />
+        <ImageButton
+            android:id="@+id/mail"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="match_parent"
+            android:background="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/mail"
+            android:src="@drawable/mail" />
+    </LinearLayout>
+</LinearLayout>

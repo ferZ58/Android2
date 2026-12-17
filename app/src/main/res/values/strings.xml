@@ -1,1 +1,13 @@
-<resources><string name="app_name">Профиль студента</string></resources>
+<resources>
+    <string name="app_name">Профиль студента</string>
+    <string name="student">Копейкин</string>
+    <string name="group">3.2ИСИП-4</string>
+    <string name="specialty">Информационные системы и программирование</string>
+    <string name="full_name">ФИО</string>
+    <string name="group_label">Группа</string>
+    <string name="specialty_label">Специальность</string>
+    <string name="contacts">Показать контакты</string>
+    <string name="avatar">Аватар студента</string>
+    <string name="profile">Профиль</string>
+    <string name="mail">Контакты</string>
+</resources>
